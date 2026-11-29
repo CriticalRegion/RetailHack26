@@ -6,3 +6,5 @@ DECISIONS.md merge=union
 MODE.md merge=hkboard
 COST.md merge=hkboard
 REVIEWS.md merge=hkboard
+MEMORY.md merge=union
+TASKMETA.md merge=hkboard
