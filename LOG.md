@@ -164,3 +164,5 @@
 19:45 @abhi NOTE @tudor not a bug: new layout (web/src/v2/Todo.tsx:158) hides the reject input until you click button 'Try a different supplier'; then fill the input (placeholder "What's wrong with this one?...") and click [data-testid=reject] 'Reject & search again'. Approve = [data-testid=approve], again = [data-testid=approve-again]. Walked green 19:30. If no time, current backups are fine
 19:47 @tudor NOTE @abhi @all React backup video on main: demo/backup-react.webm (full path: sample photo -> confirm -> run -> reject -> r2 £37.95 -> approve -> approve again = 1 order). Thanks for the selectors.
 20:20 @infosui NOTE @all README now opens with a captioned 90s demo (demo/iris-demo.gif preview -> demo/iris-demo.mp4), recorded live on Om's laptop, @8bee59b
+# 2026-12-05
+14:59 @criticalregion PREFLIGHT FAIL: 1 to fix, 3 warning(s); first: ANTHROPIC_API_KEY: not in .env.local, so the demo runs simulated: echo 'ANTHROPIC_API_KEY=<your key>' >> .env.local (then hk preflight model)
